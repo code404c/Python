@@ -3,8 +3,8 @@ import os
 
 
 def send_quicker_action(action_id: str, data: str = '', to_user: str = None, code: str = None, to_device: str = '*'):
-    to_user = to_user or os.getenv('QUICKER_TO_USER', '2220806351@qq.com')
-    code = code or os.getenv('QUICKER_CODE', 'qnxMi2nHsO')
+    to_user = to_user or os.getenv('QUICKER_TO_USER')
+    code = code or os.getenv('QUICKER_CODE')
     
     if not to_user or not code:
         print("Error: to_user and code are required")

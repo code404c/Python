@@ -55,11 +55,9 @@ class EmailSender:
             print(f"Error: 无法发送邮件. {e}")
 
 if __name__ == "__main__":
-    mail_user = "2220806351@qq.com"
-    mail_pass = "vbpvkoxhdciqdjeg"
-    # mail_user = "yuzhuowensjtu@163.com"
-    # mail_pass = "MJk6pNbHfNsLwZTA"
-    receivers = ['2220806351@qq.com']
+    mail_user = "<>"
+    mail_pass = "<>"
+    receivers = ['<>']
     title = '标题'
     content = '内容'
     attachments = ['./test.md', './test.txt']
